@@ -1,3 +1,4 @@
+<!-- Deployment configurations - Member 5 (DevOps Lead: Sandeep Verma) -->
 # Multi-Tenant E-Commerce SaaS Platform
 
 A comprehensive SaaS architecture empowering independent vendors to launch their own digital storefronts (subdomains) and manage inventory, pricing, and visual branding in one unified ecosystem.
