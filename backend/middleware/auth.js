@@ -1,3 +1,4 @@
+// Authentication middleware validation - Member 3 (Backend Engineer)
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
