@@ -1,3 +1,4 @@
+// Order Mongoose Schema configurations - Member 4 (Database Specialist)
 const mongoose = require('mongoose');
 
 const OrderSchema = new mongoose.Schema(
