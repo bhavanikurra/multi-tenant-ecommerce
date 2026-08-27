@@ -1,3 +1,4 @@
+// Frontend routing configurations - Member 2 (Frontend Lead)
 import React, { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
